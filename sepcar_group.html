@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SepCar Autohuolto | Autokorjaamo Vantaa – Kelatie 16</title>
+<meta name="description" content="Ammattimainen autokorjaamo Vantaassa. Jakohihna, vaihteisto, jarrut, määräaikaishuolto. Sijaisauto veloituksetta. Professional car repair Vantaa – timing belt, gearbox, brakes. ☎ 050 322 8790">
+<meta name="keywords" content="autokorjaamo Vantaa, autohuolto Vantaa, jakohihnan vaihto Vantaa, vaihteistohuolto Vantaa, SepCar, car repair Vantaa, SepCar Group">
+<meta name="robots" content="index, follow">
+<meta name="geo.region" content="FI-ES">
+<meta name="geo.placename" content="Vantaa, Finland">
+<meta name="geo.position" content="60.3489;25.0389">
+<link rel="canonical" href="https://www.sepcar.fi/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="SepCar Autohuolto – Autokorjaamo Vantaa">
+<meta property="og:description" content="Jakohihna, vaihteisto, jarrut ja huollot Vantaassa. Sijaisauto veloituksetta. ☎ 050 322 8790">
+<meta property="og:locale" content="fi_FI">
+<meta property="og:locale:alternate" content="en_GB">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "SepCar Group Oy",
+  "alternateName": "SepCar Autohuolto",
+  "description": "Ammattimainen autokorjaamo Vantaassa. Jakohihna, vaihteisto, jarrut, määräaikaishuolto. Sijaisauto veloituksetta.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Kelatie 16 A 6",
+    "addressLocality": "Vantaa",
+    "postalCode": "01450",
+    "addressCountry": "FI"
+  },
+  "geo": {"@type":"GeoCoordinates","latitude":60.3489,"longitude":25.0389},
+  "telephone": "+358503228790",
+  "email": "sepcarexpress@gmail.com",
+  "openingHoursSpecification": [
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"17:00"}
+  ],
+  "priceRange": "€€",
+  "aggregateRating": {"@type":"AggregateRating","ratingValue":"4.7","reviewCount":"114"},
+  "areaServed": ["Vantaa","Helsinki","Kerava","Espoo"],
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Autohuoltopalvelut",
+    "itemListElement": [
+      {"@type":"Offer","name":"Määräaikaishuolto","price":"250","priceCurrency":"EUR"},
+      {"@type":"Offer","name":"Automaattivaihteiston öljynvaihto","price":"290","priceCurrency":"EUR"},
+      {"@type":"Offer","name":"Jarrupalojen vaihto","price":"250","priceCurrency":"EUR"}
+    ]
+  }
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #0d0d0d;
+  --surface: #161616;
+  --surface2: #1e1e1e;
+  --yellow: #f5c400;
+  --yellow-dark: #c49b00;
+  --yellow-pale: rgba(245,196,0,0.08);
+  --white: #f0ede8;
+  --muted: #6e6e6e;
+  --border: rgba(240,237,232,0.08);
+  --font-display: 'Syne', sans-serif;
+  --font-body: 'Inter', sans-serif;
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{background:var(--bg);color:var(--white);font-family:var(--font-body);font-weight:300;line-height:1.65;overflow-x:hidden;}
+.lang-fi .en{display:none;}
+.lang-en .fi{display:none;}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:1.1rem 2.5rem;background:rgba(13,13,13,0.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--border);}
+.nav-logo{font-family:var(--font-display);font-size:1.4rem;font-weight:800;color:var(--white);text-decoration:none;letter-spacing:-0.02em;}
+.nav-logo span{color:var(--yellow);}
+.nav-links{display:flex;gap:2rem;list-style:none;align-items:center;}
+.nav-links a{color:rgba(240,237,232,0.5);text-decoration:none;font-size:0.82rem;font-weight:400;letter-spacing:0.06em;text-transform:uppercase;transition:color 0.2s;}
+.nav-links a:hover{color:var(--white);}
+.lang-btn{background:none;border:1px solid var(--border);color:rgba(240,237,232,0.4);padding:0.28rem 0.65rem;border-radius:4px;font-size:0.72rem;cursor:pointer;transition:all 0.2s;letter-spacing:0.05em;font-family:var(--font-body);}
+.lang-btn.active,.lang-btn:hover{background:var(--yellow);border-color:var(--yellow);color:var(--bg);}
+.cta-nav{background:var(--yellow) !important;color:var(--bg) !important;padding:0.5rem 1.2rem;border-radius:4px;font-weight:500 !important;font-size:0.82rem !important;text-transform:uppercase !important;letter-spacing:0.06em !important;transition:background 0.2s !important;}
+.cta-nav:hover{background:var(--yellow-dark) !important;}
+
+/* HERO */
+#hero{min-height:100vh;padding-top:68px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;}
+.hero-left{display:flex;flex-direction:column;justify-content:center;padding:5rem 3rem 5rem 3.5rem;position:relative;}
+.hero-left::before{content:'';position:absolute;top:0;left:0;width:3px;height:100%;background:var(--yellow);}
+
+.hero-tag{font-size:0.68rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--yellow);font-weight:500;margin-bottom:1.2rem;padding-left:1rem;}
+
+h1{font-family:var(--font-display);font-size:clamp(3rem,6vw,5.5rem);font-weight:800;line-height:0.95;letter-spacing:-0.03em;margin-bottom:1.5rem;}
+h1 .accent{color:var(--yellow);display:block;}
+
+.hero-sub{font-size:1rem;color:rgba(240,237,232,0.55);max-width:400px;margin-bottom:2.5rem;line-height:1.75;padding-left:1rem;}
+
+.hero-btns{display:flex;gap:0.8rem;flex-wrap:wrap;margin-bottom:3rem;padding-left:1rem;}
+.btn-primary{display:inline-flex;align-items:center;gap:0.5rem;background:var(--yellow);color:var(--bg);padding:0.9rem 2rem;border-radius:4px;text-decoration:none;font-weight:500;font-size:0.88rem;letter-spacing:0.04em;text-transform:uppercase;transition:background 0.2s;}
+.btn-primary:hover{background:var(--yellow-dark);}
+.btn-outline{display:inline-flex;align-items:center;gap:0.5rem;background:transparent;color:var(--white);padding:0.9rem 2rem;border-radius:4px;text-decoration:none;font-weight:400;font-size:0.88rem;border:1px solid var(--border);text-transform:uppercase;letter-spacing:0.04em;transition:all 0.2s;}
+.btn-outline:hover{border-color:var(--yellow);color:var(--yellow);}
+
+.hero-stats{display:flex;gap:0;border-top:1px solid var(--border);margin-left:1rem;}
+.stat{padding:1.2rem 2rem 1.2rem 0;border-right:1px solid var(--border);margin-right:2rem;}
+.stat:last-child{border-right:none;margin-right:0;}
+.stat-n{font-family:var(--font-display);font-size:2rem;font-weight:800;color:var(--yellow);line-height:1;letter-spacing:-0.02em;}
+.stat-l{font-size:0.65rem;text-transform:uppercase;letter-spacing:0.12em;color:var(--muted);margin-top:0.2rem;}
+
+/* HERO RIGHT */
+.hero-right{background:var(--surface);position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;padding:3rem;}
+.hero-right::before{content:'';position:absolute;inset:0;background:repeating-linear-gradient(45deg,transparent,transparent 40px,rgba(245,196,0,0.02) 40px,rgba(245,196,0,0.02) 41px);}
+.price-cards{position:relative;z-index:1;display:flex;flex-direction:column;gap:0.8rem;width:100%;max-width:340px;}
+.price-card{background:var(--surface2);border:1px solid var(--border);border-radius:8px;padding:1.2rem 1.5rem;display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:border-color 0.2s;}
+.price-card:hover{border-color:rgba(245,196,0,0.3);}
+.price-card.featured{border-color:var(--yellow);background:var(--yellow-pale);}
+.pc-name{font-size:0.88rem;font-weight:500;color:var(--white);margin-bottom:0.15rem;}
+.pc-sub{font-size:0.72rem;color:var(--muted);}
+.pc-price{font-family:var(--font-display);font-size:1.3rem;font-weight:700;color:var(--yellow);white-space:nowrap;}
+.pc-from{font-size:0.65rem;color:var(--muted);text-align:right;margin-top:0.1rem;}
+.hero-right-label{position:absolute;top:1.5rem;right:1.5rem;font-size:0.65rem;letter-spacing:0.15em;text-transform:uppercase;color:var(--muted);font-family:var(--font-display);}
+
+/* STRIP */
+.strip{background:var(--yellow);padding:0.75rem 2.5rem;display:flex;justify-content:center;gap:3rem;flex-wrap:wrap;}
+.strip-item{display:flex;align-items:center;gap:0.5rem;font-size:0.78rem;font-weight:500;color:var(--bg);letter-spacing:0.04em;text-transform:uppercase;}
+
+/* SERVICES */
+#palvelut{padding:6rem 2.5rem;max-width:1200px;margin:0 auto;}
+.eyebrow{font-size:0.68rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--yellow);font-weight:500;margin-bottom:0.5rem;font-family:var(--font-display);}
+.sec-h2{font-family:var(--font-display);font-size:clamp(2rem,4vw,3.2rem);font-weight:800;letter-spacing:-0.03em;margin-bottom:2.5rem;line-height:1;}
+
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);}
+.svc{background:var(--surface);padding:2rem;transition:background 0.2s;}
+.svc:hover{background:var(--surface2);}
+.svc-num{font-family:var(--font-display);font-size:0.65rem;color:var(--yellow);letter-spacing:0.15em;margin-bottom:0.8rem;font-weight:700;}
+.svc-icon{font-size:1.6rem;margin-bottom:0.8rem;display:block;}
+.svc-name{font-family:var(--font-display);font-size:1.2rem;font-weight:700;letter-spacing:-0.02em;margin-bottom:0.5rem;}
+.svc-desc{font-size:0.8rem;color:rgba(240,237,232,0.5);line-height:1.6;}
+.svc-price{display:inline-block;margin-top:0.8rem;font-family:var(--font-display);font-size:0.88rem;font-weight:700;color:var(--yellow);}
+
+/* PRICE TABLE */
+#hinnasto{padding:6rem 2.5rem;background:var(--surface);}
+.price-inner{max-width:1200px;margin:0 auto;}
+.price-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2rem;margin-top:2.5rem;}
+.price-table{background:var(--surface2);border:1px solid var(--border);border-radius:8px;overflow:hidden;}
+.pt-header{background:var(--yellow);padding:1rem 1.5rem;font-family:var(--font-display);font-weight:700;font-size:0.9rem;color:var(--bg);letter-spacing:0.04em;text-transform:uppercase;}
+.pt-row{display:flex;justify-content:space-between;align-items:center;padding:0.7rem 1.5rem;border-bottom:1px solid var(--border);font-size:0.82rem;gap:1rem;}
+.pt-row:last-child{border-bottom:none;}
+.pt-row:hover{background:rgba(245,196,0,0.04);}
+.pt-service{color:rgba(240,237,232,0.75);flex:1;}
+.pt-price{font-family:var(--font-display);font-weight:700;color:var(--yellow);white-space:nowrap;font-size:0.88rem;}
+
+/* USP */
+#miksi{padding:6rem 2.5rem;max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center;}
+.usp-list{display:flex;flex-direction:column;gap:1.5rem;margin-top:2rem;}
+.usp-item{display:flex;gap:1.2rem;align-items:flex-start;}
+.usp-icon{width:40px;height:40px;background:var(--yellow-pale);border:1px solid rgba(245,196,0,0.2);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0;}
+.usp-title{font-weight:500;font-size:0.92rem;margin-bottom:0.2rem;}
+.usp-desc{font-size:0.78rem;color:var(--muted);line-height:1.55;}
+
+.review-stack{display:flex;flex-direction:column;gap:1rem;}
+.rc{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:1.5rem;}
+.rc-stars{color:var(--yellow);font-size:0.85rem;letter-spacing:0.05em;margin-bottom:0.6rem;}
+.rc-text{font-size:0.83rem;color:rgba(240,237,232,0.65);line-height:1.65;font-style:italic;margin-bottom:0.7rem;}
+.rc-author{font-size:0.65rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--muted);font-family:var(--font-display);}
+
+/* CONTACT */
+#yhteystiedot{padding:6rem 2.5rem;background:var(--surface);}
+.contact-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start;}
+.ci{display:flex;gap:1rem;margin-bottom:1.5rem;}
+.ci-box{width:40px;height:40px;background:var(--yellow-pale);border:1px solid rgba(245,196,0,0.2);border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0;}
+.ci-label{font-size:0.62rem;text-transform:uppercase;letter-spacing:0.12em;color:var(--muted);margin-bottom:0.2rem;font-family:var(--font-display);}
+.ci-val{font-size:0.92rem;color:var(--white);}
+.ci-val a{color:var(--white);text-decoration:none;transition:color 0.2s;}
+.ci-val a:hover{color:var(--yellow);}
+
+.hours-grid{display:grid;grid-template-columns:auto 1fr;gap:0.3rem 1.5rem;margin-top:1.5rem;}
+.h-day{font-size:0.72rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--muted);}
+.h-time{font-size:0.82rem;color:var(--white);}
+.h-closed{color:var(--muted) !important;}
+
+.cta-box{background:var(--yellow);border-radius:8px;padding:2.5rem;text-align:center;}
+.cta-box-h{font-family:var(--font-display);font-size:1.8rem;font-weight:800;color:var(--bg);margin-bottom:0.6rem;letter-spacing:-0.02em;}
+.cta-box-p{font-size:0.85rem;color:rgba(13,13,13,0.65);margin-bottom:2rem;line-height:1.6;}
+.btn-dark{display:inline-flex;align-items:center;gap:0.5rem;background:var(--bg);color:var(--white);padding:1rem 2.5rem;border-radius:4px;text-decoration:none;font-weight:500;font-size:0.9rem;text-transform:uppercase;letter-spacing:0.06em;transition:background 0.2s;}
+.btn-dark:hover{background:var(--surface);}
+
+/* FOOTER */
+footer{background:#080808;border-top:1px solid var(--border);padding:2rem 2.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;}
+.footer-logo{font-family:var(--font-display);font-size:1.1rem;font-weight:800;letter-spacing:-0.02em;}
+.footer-logo span{color:var(--yellow);}
+.footer-copy{font-size:0.68rem;color:var(--muted);}
+
+/* FLOAT */
+.float-cta{position:fixed;bottom:2rem;right:2rem;z-index:200;background:var(--yellow);color:var(--bg);padding:0.9rem 1.5rem;border-radius:50px;display:flex;align-items:center;gap:0.5rem;text-decoration:none;font-weight:500;font-size:0.85rem;box-shadow:0 4px 20px rgba(245,196,0,0.35);animation:pulse 3s infinite;}
+@keyframes pulse{0%,100%{box-shadow:0 4px 20px rgba(245,196,0,0.35);}50%{box-shadow:0 4px 30px rgba(245,196,0,0.6);}}
+
+.fade-up{opacity:0;transform:translateY(20px);transition:opacity 0.6s ease,transform 0.6s ease;}
+.fade-up.visible{opacity:1;transform:translateY(0);}
+
+@media(max-width:900px){
+  #hero{grid-template-columns:1fr;}
+  .hero-right{display:none;}
+  .services-grid{grid-template-columns:1fr 1fr;}
+  .price-grid{grid-template-columns:1fr;}
+  #miksi{grid-template-columns:1fr;}
+  .contact-inner{grid-template-columns:1fr;}
+  nav{padding:1rem 1.5rem;}
+  .nav-links{display:none;}
+}
+@media(max-width:600px){
+  .services-grid{grid-template-columns:1fr;}
+  .hero-left{padding:3rem 1.5rem;}
+  #palvelut,#hinnasto,#miksi,#yhteystiedot{padding:4rem 1.5rem;}
+}
+</style>
+</head>
+<body class="lang-fi" id="body">
+
+<a href="tel:+358503228790" class="float-cta">
+  📞 <span class="fi">Soita nyt</span><span class="en">Call now</span>
+</a>
+
+<nav>
+  <a href="#" class="nav-logo">Sep<span>Car</span></a>
+  <ul class="nav-links">
+    <li><a href="#palvelut" class="fi">Palvelut</a><a href="#palvelut" class="en">Services</a></li>
+    <li><a href="#hinnasto" class="fi">Hinnasto</a><a href="#hinnasto" class="en">Prices</a></li>
+    <li><a href="#miksi" class="fi">Miksi me?</a><a href="#miksi" class="en">Why us?</a></li>
+    <li><a href="#yhteystiedot" class="fi">Yhteystiedot</a><a href="#yhteystiedot" class="en">Contact</a></li>
+    <li>
+      <button class="lang-btn active" id="btn-fi" onclick="setLang('fi')">FI</button>
+      <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+    </li>
+    <li><a href="tel:+358503228790" class="cta-nav">☎ 050 322 8790</a></li>
+  </ul>
+</nav>
+
+<section id="hero">
+  <div class="hero-left">
+    <p class="hero-tag fi">Vantaa · Est. 2016 · Kelatie 16</p>
+    <p class="hero-tag en">Vantaa · Est. 2016 · Kelatie 16</p>
+
+    <h1 class="fi">AUTOHUOLTO<br><span class="accent">JOLLA VOI</span>LUOTTAA</h1>
+    <h1 class="en">CAR SERVICE<br><span class="accent">YOU CAN</span>TRUST</h1>
+
+    <p class="hero-sub fi">Ammattitaitoinen autokorjaamo Vantaassa. Jakohihnat, vaihteistot, jarrut ja kaikki huollot. Sijaisauto veloituksetta.</p>
+    <p class="hero-sub en">Professional car repair in Vantaa. Timing belts, gearboxes, brakes and all services. Courtesy car at no extra cost.</p>
+
+    <div class="hero-btns">
+      <a href="tel:+358503228790" class="btn-primary">📞 <span class="fi">Varaa aika</span><span class="en">Book now</span></a>
+      <a href="#hinnasto" class="btn-outline"><span class="fi">Katso hinnasto →</span><span class="en">View prices →</span></a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-n">4.7★</div>
+        <div class="stat-l fi">Google arvio</div>
+        <div class="stat-l en">Google rating</div>
+      </div>
+      <div class="stat">
+        <div class="stat-n">114+</div>
+        <div class="stat-l fi">Arvostelua</div>
+        <div class="stat-l en">Reviews</div>
+      </div>
+      <div class="stat">
+        <div class="stat-n">8+</div>
+        <div class="stat-l fi">Vuotta</div>
+        <div class="stat-l en">Years</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <span class="hero-right-label fi">Esimerkkihinnat</span>
+    <span class="hero-right-label en">Sample prices</span>
+    <div class="price-cards">
+      <div class="price-card featured">
+        <div><p class="pc-name fi">Määräaikaishuolto</p><p class="pc-name en">Scheduled service</p><p class="pc-sub fi">Öljy + suodattimet</p><p class="pc-sub en">Oil + filters</p></div>
+        <div><p class="pc-price">250€</p><p class="pc-from">alk.</p></div>
+      </div>
+      <div class="price-card">
+        <div><p class="pc-name fi">Automaattivaihteiston öljy</p><p class="pc-name en">Auto gearbox oil</p><p class="pc-sub fi">100% vaihto huuhtelemalla</p><p class="pc-sub en">100% flush change</p></div>
+        <div><p class="pc-price">290€</p><p class="pc-from">alk.</p></div>
+      </div>
+      <div class="price-card">
+        <div><p class="pc-name fi">Jakohihnan vaihto</p><p class="pc-name en">Timing belt change</p><p class="pc-sub fi">VAG 1.0–1.4 TSi</p><p class="pc-sub en">VAG 1.0–1.4 TSi</p></div>
+        <div><p class="pc-price">690€</p><p class="pc-from">alk.</p></div>
+      </div>
+      <div class="price-card">
+        <div><p class="pc-name fi">Jarrulevyt + palat edessä</p><p class="pc-name en">Front brake discs + pads</p><p class="pc-sub fi">Osat + työ</p><p class="pc-sub en">Parts + labour</p></div>
+        <div><p class="pc-price">450€</p><p class="pc-from">alk.</p></div>
+      </div>
+      <div class="price-card">
+        <div><p class="pc-name fi">Ilmastointihuolto</p><p class="pc-name en">AC service</p><p class="pc-sub fi">R134a, max 300g</p><p class="pc-sub en">R134a, max 300g</p></div>
+        <div><p class="pc-price">80€</p><p class="pc-from">alk.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="strip-item">🚗 <span class="fi">Sijaisauto veloituksetta</span><span class="en">Free courtesy car</span></div>
+  <div class="strip-item">📍 <span>Kelatie 16, 01450 Vantaa</span></div>
+  <div class="strip-item">⏰ <span>Ma–Pe 8–17</span></div>
+  <div class="strip-item">🔧 <span class="fi">Kaikki merkit</span><span class="en">All brands</span></div>
+</div>
+
+<!-- SERVICES -->
+<section id="palvelut">
+  <div class="fade-up">
+    <p class="eyebrow fi">Erikoisosaamisemme</p>
+    <p class="eyebrow en">Our specialities</p>
+    <h2 class="sec-h2 fi">MITÄ TEEMME</h2>
+    <h2 class="sec-h2 en">WHAT WE DO</h2>
+  </div>
+  <div class="services-grid fade-up">
+    <div class="svc"><div class="svc-num">01</div><span class="svc-icon">⛓️</span>
+      <h3 class="svc-name fi">JAKOHIHNA & KETJU</h3><h3 class="svc-name en">TIMING BELT & CHAIN</h3>
+      <p class="svc-desc fi">VAG, BMW, Volvo, Mercedes, Peugeot ja muut. Kaikki sarjat vaihdetaan kerralla.</p>
+      <p class="svc-desc en">VAG, BMW, Volvo, Mercedes, Peugeot and more. All kits replaced at once.</p>
+      <span class="svc-price fi">alk. 550€</span><span class="svc-price en">from 550€</span>
+    </div>
+    <div class="svc"><div class="svc-num">02</div><span class="svc-icon">⚙️</span>
+      <h3 class="svc-name fi">VAIHTEISTOHUOLTO</h3><h3 class="svc-name en">GEARBOX SERVICE</h3>
+      <p class="svc-desc fi">Automaattivaihteiston 100% öljynvaihto huuhtelemalla. DSG, ZF, CVT ja muut.</p>
+      <p class="svc-desc en">100% automatic gearbox oil flush. DSG, ZF, CVT and more.</p>
+      <span class="svc-price fi">alk. 290€</span><span class="svc-price en">from 290€</span>
+    </div>
+    <div class="svc"><div class="svc-num">03</div><span class="svc-icon">🔴</span>
+      <h3 class="svc-name fi">JARRUHUOLTO</h3><h3 class="svc-name en">BRAKE SERVICE</h3>
+      <p class="svc-desc fi">Jarrupalat, -levyt, jarruneste ja kytkin. Turvallisuus ensin.</p>
+      <p class="svc-desc en">Brake pads, discs, fluid and clutch. Safety first, always.</p>
+      <span class="svc-price fi">alk. 250€</span><span class="svc-price en">from 250€</span>
+    </div>
+    <div class="svc"><div class="svc-num">04</div><span class="svc-icon">🔧</span>
+      <h3 class="svc-name fi">MÄÄRÄAIKAISHUOLTO</h3><h3 class="svc-name en">SCHEDULED SERVICE</h3>
+      <p class="svc-desc fi">Öljynvaihto, suodattimet ja kaikki huolto-ohjelmat. Takuu pysyy voimassa.</p>
+      <p class="svc-desc en">Oil change, filters and all service programmes. Warranty remains valid.</p>
+      <span class="svc-price fi">alk. 250€</span><span class="svc-price en">from 250€</span>
+    </div>
+    <div class="svc"><div class="svc-num">05</div><span class="svc-icon">❄️</span>
+      <h3 class="svc-name fi">ILMASTOINTI</h3><h3 class="svc-name en">AIR CONDITIONING</h3>
+      <p class="svc-desc fi">Ilmastointihuolto R134a ja R1234yf. Nopea palvelu, kilpailukykyinen hinta.</p>
+      <p class="svc-desc en">AC service R134a and R1234yf refrigerants. Fast turnaround, competitive price.</p>
+      <span class="svc-price fi">alk. 80€</span><span class="svc-price en">from 80€</span>
+    </div>
+    <div class="svc"><div class="svc-num">06</div><span class="svc-icon">🔩</span>
+      <h3 class="svc-name fi">ALUSTATYÖT</h3><h3 class="svc-name en">SUSPENSION WORK</h3>
+      <p class="svc-desc fi">Iskunvaimentimet, jouset, pallonivelet ja raidetangon päät.</p>
+      <p class="svc-desc en">Shock absorbers, springs, ball joints and track rod ends.</p>
+      <span class="svc-price fi">alk. 40€/kpl</span><span class="svc-price en">from 40€/pc</span>
+    </div>
+  </div>
+</section>
+
+<!-- PRICE TABLE -->
+<section id="hinnasto">
+  <div class="price-inner">
+    <div class="fade-up">
+      <p class="eyebrow fi">Selkeät hinnat etukäteen</p>
+      <p class="eyebrow en">Clear prices upfront</p>
+      <h2 class="sec-h2 fi">HINNASTO</h2>
+      <h2 class="sec-h2 en">PRICE LIST</h2>
+    </div>
+    <div class="price-grid fade-up">
+      <div class="price-table">
+        <div class="pt-header fi">Jakohihnan vaihto</div>
+        <div class="pt-header en">Timing belt change</div>
+        <div class="pt-row"><span class="pt-service">Citroen/Peugeot 1.6 HDI</span><span class="pt-price">550€</span></div>
+        <div class="pt-row"><span class="pt-service">VAG 1.0 / 1.2 / 1.4 TSi</span><span class="pt-price">690€</span></div>
+        <div class="pt-row"><span class="pt-service">VAG 1.5 TSi 2018–</span><span class="pt-price">690€</span></div>
+        <div class="pt-row"><span class="pt-service">Volvo S60/S80/V70 2.4D</span><span class="pt-price">650€</span></div>
+        <div class="pt-row"><span class="pt-service">VW Golf/Passat 2.0 TDI</span><span class="pt-price">650€</span></div>
+        <div class="pt-row"><span class="pt-service">Chrysler Voyager 2.5/2.8 CRD</span><span class="pt-price">990€</span></div>
+      </div>
+      <div class="price-table">
+        <div class="pt-header fi">Automaattivaihteiston öljy</div>
+        <div class="pt-header en">Gearbox oil change</div>
+        <div class="pt-row"><span class="pt-service fi">100% öljynvaihto huuhtelemalla</span><span class="pt-service en">100% flush change</span><span class="pt-price">290€</span></div>
+        <div class="pt-row"><span class="pt-service">BMW ZF6HP / ZF8HP</span><span class="pt-price">450€</span></div>
+        <div class="pt-row"><span class="pt-service">Audi ZF6HP</span><span class="pt-price">450€</span></div>
+        <div class="pt-row"><span class="pt-service">VAG DSG6 / DSG7</span><span class="pt-price">290€</span></div>
+        <div class="pt-row"><span class="pt-service">Mercedes 7G-tronic (–2010)</span><span class="pt-price">390€</span></div>
+        <div class="pt-row"><span class="pt-service">Volvo S60/XC70/XC90</span><span class="pt-price">290€</span></div>
+      </div>
+      <div class="price-table">
+        <div class="pt-header fi">Jarrut</div>
+        <div class="pt-header en">Brakes</div>
+        <div class="pt-row"><span class="pt-service fi">Jarrupalat edessä + takana</span><span class="pt-service en">Brake pads front + rear</span><span class="pt-price">250€</span></div>
+        <div class="pt-row"><span class="pt-service fi">Jarrulevyt + palat edessä</span><span class="pt-service en">Front discs + pads</span><span class="pt-price">450€</span></div>
+        <div class="pt-row"><span class="pt-service fi">Jarrulevyt + palat takana</span><span class="pt-service en">Rear discs + pads</span><span class="pt-price">290€</span></div>
+        <div class="pt-row"><span class="pt-service fi">Jarrunesteen vaihto</span><span class="pt-service en">Brake fluid change</span><span class="pt-price">50€</span></div>
+      </div>
+      <div class="price-table">
+        <div class="pt-header fi">Alustatyöt & muut</div>
+        <div class="pt-header en">Suspension & other</div>
+        <div class="pt-row"><span class="pt-service fi">Etuiskunvaimennin (kpl)</span><span class="pt-service en">Front shock absorber (pc)</span><span class="pt-price">100€</span></div>
+        <div class="pt-row"><span class="pt-service fi">Etujousen vaihto</span><span class="pt-service en">Front spring change</span><span class="pt-price">100€</span></div>
+        <div class="pt-row"><span class="pt-service fi">Alapallonivel</span><span class="pt-service en">Lower ball joint</span><span class="pt-price">40€</span></div>
+        <div class="pt-row"><span class="pt-service fi">Ilmastointihuolto R134a</span><span class="pt-service en">AC service R134a</span><span class="pt-price">80€</span></div>
+        <div class="pt-row"><span class="pt-service fi">Määräaikaishuolto</span><span class="pt-service en">Scheduled service</span><span class="pt-price">250€</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="miksi">
+  <div class="fade-up">
+    <p class="eyebrow fi">Miksi valita SepCar</p>
+    <p class="eyebrow en">Why choose SepCar</p>
+    <h2 class="sec-h2 fi">REHELLISTÄ<br>AUTOHUOLTOA</h2>
+    <h2 class="sec-h2 en">HONEST<br>CAR SERVICE</h2>
+    <ul class="usp-list">
+      <li class="usp-item"><div class="usp-icon">🚗</div><div><p class="usp-title fi">Sijaisauto veloituksetta</p><p class="usp-title en">Free courtesy car</p><p class="usp-desc fi">Huollon ajaksi saat sijaisauton ilman lisäkustannuksia. Elämä jatkuu.</p><p class="usp-desc en">We give you a courtesy car during the service at no extra cost. Life goes on.</p></div></li>
+      <li class="usp-item"><div class="usp-icon">💰</div><div><p class="usp-title fi">Selkeä hinnasto etukäteen</p><p class="usp-title en">Clear pricing upfront</p><p class="usp-desc fi">Kerromme hinnan ennen töiden aloitusta. Ei yllätyksiä laskussa.</p><p class="usp-desc en">We confirm the price before starting work. No surprises on the bill.</p></div></li>
+      <li class="usp-item"><div class="usp-icon">🔧</div><div><p class="usp-title fi">Erikoistunut vaativiin korjauksiin</p><p class="usp-title en">Specialised in complex repairs</p><p class="usp-desc fi">Jakohihnat, vaihteistot, kytkimet — teemme töitä joita muut välttelevät.</p><p class="usp-desc en">Timing belts, gearboxes, clutches — we do the jobs others avoid.</p></div></li>
+      <li class="usp-item"><div class="usp-icon">🌍</div><div><p class="usp-title fi">Palvelu englanniksi</p><p class="usp-title en">Service in English</p><p class="usp-desc fi">Palvelemme sujuvasti myös englanniksi — ei kielimuuria.</p><p class="usp-desc en">We serve fluently in English — no language barrier whatsoever.</p></div></li>
+    </ul>
+  </div>
+  <div class="review-stack fade-up">
+    <div class="rc"><div class="rc-stars">★★★★★</div><p class="rc-text">"Great service at a fair price. They explained exactly what needed to be done and why. The courtesy car was a lifesaver. Will definitely come back."</p><p class="rc-author">Google Maps · 5/5</p></div>
+    <div class="rc"><div class="rc-stars">★★★★★</div><p class="rc-text fi">"Ammattitaitoinen ja rehellinen korjaamo. Jakohihnan vaihto sujui nopeasti ja hinta oli kilpailukykyinen. Sijaisauto pelasti päivän!"</p><p class="rc-text en">"Professional and honest workshop. Timing belt swap went quickly and price was competitive. Courtesy car saved the day!"</p><p class="rc-author">Google Maps · 5/5</p></div>
+    <div class="rc"><div class="rc-stars">★★★★★</div><p class="rc-text">"Vaihteiston öljynvaihto tehty täällä kolmelle autolle. Aina sama laadukas työ ja reilu hinta. Suosittelen kaikille!"</p><p class="rc-author">Google Maps · 5/5</p></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="yhteystiedot">
+  <div class="contact-inner">
+    <div class="fade-up">
+      <p class="eyebrow fi">Ota yhteyttä</p>
+      <p class="eyebrow en">Get in touch</p>
+      <h2 class="sec-h2 fi">LÖYDÄ MEIDÄT</h2>
+      <h2 class="sec-h2 en">FIND US</h2>
+      <div class="ci"><div class="ci-box">📞</div><div><p class="ci-label fi">Puhelin</p><p class="ci-label en">Phone</p><p class="ci-val"><a href="tel:+358503228790">050 322 8790</a></p></div></div>
+      <div class="ci"><div class="ci-box">✉️</div><div><p class="ci-label fi">Sähköposti</p><p class="ci-label en">Email</p><p class="ci-val"><a href="mailto:sepcarexpress@gmail.com">sepcarexpress@gmail.com</a></p></div></div>
+      <div class="ci"><div class="ci-box">📍</div><div><p class="ci-label fi">Osoite</p><p class="ci-label en">Address</p><p class="ci-val">Kelatie 16 A 6<br>01450 Vantaa</p></div></div>
+      <div class="hours-grid">
+        <span class="h-day fi">Ma–Pe</span><span class="h-day en">Mon–Fri</span>
+        <span class="h-time">08:00 – 17:00</span>
+        <span class="h-day fi">La–Su</span><span class="h-day en">Sat–Sun</span>
+        <span class="h-time h-closed fi">Suljettu</span>
+        <span class="h-time h-closed en">Closed</span>
+      </div>
+    </div>
+    <div class="fade-up">
+      <div class="cta-box">
+        <p class="cta-box-h fi">Varaa aika tänään</p>
+        <p class="cta-box-h en">Book today</p>
+        <p class="cta-box-p fi">Soita ja kerro autosi merkki ja ongelma — annamme hinnan ja ajan heti. Sijaisauto odottaa.</p>
+        <p class="cta-box-p en">Call and tell us your car's make and the issue — we'll give you a price and time slot straight away. Courtesy car ready.</p>
+        <a href="tel:+358503228790" class="btn-dark">📞 050 322 8790</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">Sep<span>Car</span> Group Oy</div>
+  <p class="footer-copy fi">© 2025 SepCar Group Oy · Kelatie 16 A 6, 01450 Vantaa · Y-tunnus: 2761738-5</p>
+  <p class="footer-copy en">© 2025 SepCar Group Oy · Kelatie 16 A 6, 01450 Vantaa · Business ID: 2761738-5</p>
+  <div style="font-size:0.65rem;color:var(--muted);font-family:monospace;">FI / EN</div>
+</footer>
+
+<script>
+function setLang(lang){
+  document.getElementById('body').className='lang-'+lang;
+  document.documentElement.lang=lang;
+  document.getElementById('btn-fi').classList.toggle('active',lang==='fi');
+  document.getElementById('btn-en').classList.toggle('active',lang==='en');
+}
+const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible');});},{threshold:0.1});
+document.querySelectorAll('.fade-up').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
